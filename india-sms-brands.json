@@ -1,0 +1,2056 @@
+{
+  "version": 1,
+  "updated": "2026-12-24",
+  "source": "https://github.com/wassayknp/HushUp-SMS-Registry",
+  "logoBaseUrl": "https://raw.githubusercontent.com/wassayknp/HushUp-SMS-Registry/main/logos/",
+  "brands": [
+    {
+      "key": "hdfc",
+      "name": "HDFC Bank",
+      "domains": [
+        "hdfcbank.com"
+      ],
+      "dltIds": [
+        "HDFCBK",
+        "HDFCB",
+        "HDFC",
+        "HDFCBN",
+        "HDFCHQ"
+      ],
+      "aliases": [
+        "HDFC Bank",
+        "HDFC"
+      ],
+      "color": "#004C8F",
+      "logoKey": "hdfc"
+    },
+    {
+      "key": "icici",
+      "name": "ICICI Bank",
+      "domains": [
+        "icicibank.com"
+      ],
+      "dltIds": [
+        "ICICIB",
+        "ICICIT",
+        "ICICIP",
+        "ICICI"
+      ],
+      "aliases": [
+        "ICICI Bank",
+        "ICICI"
+      ],
+      "color": "#F06321",
+      "logoKey": "icici"
+    },
+    {
+      "key": "sbi",
+      "name": "State Bank of India",
+      "domains": [
+        "onlinesbi.sbi",
+        "sbi.co.in",
+        "sbi"
+      ],
+      "dltIds": [
+        "SBIINB",
+        "SBIUPI",
+        "SBIPSG",
+        "SBIOTP",
+        "CBSSBI",
+        "ATMSBI",
+        "SBICRD",
+        "SBIBNK",
+        "SBICAR",
+        "SBIYON",
+        "SBISMS",
+        "SBI"
+      ],
+      "aliases": [
+        "State Bank of India",
+        "SBI",
+        "SBI Bank"
+      ],
+      "color": "#280071",
+      "logoKey": "sbi"
+    },
+    {
+      "key": "axis",
+      "name": "Axis Bank",
+      "domains": [
+        "axisbank.com"
+      ],
+      "dltIds": [
+        "AXISBK",
+        "AXISB",
+        "AXIS"
+      ],
+      "aliases": [
+        "Axis Bank"
+      ],
+      "color": "#97144D",
+      "logoKey": "axis"
+    },
+    {
+      "key": "kotak",
+      "name": "Kotak Mahindra Bank",
+      "domains": [
+        "kotak.com"
+      ],
+      "dltIds": [
+        "KOTAKB",
+        "KOTAKM",
+        "KOTAK"
+      ],
+      "aliases": [
+        "Kotak Mahindra Bank",
+        "Kotak"
+      ],
+      "color": "#ED1C24",
+      "logoKey": "kotak"
+    },
+    {
+      "key": "pnb",
+      "name": "Punjab National Bank",
+      "domains": [
+        "pnbindia.in"
+      ],
+      "dltIds": [
+        "PNBSMS",
+        "PNBOTP",
+        "PNB"
+      ],
+      "aliases": [
+        "Punjab National Bank",
+        "PNB"
+      ],
+      "color": "#B51A1A",
+      "logoKey": "pnb"
+    },
+    {
+      "key": "bob",
+      "name": "Bank of Baroda",
+      "domains": [
+        "bankofbaroda.in"
+      ],
+      "dltIds": [
+        "BOBTXN",
+        "BOBSMS",
+        "BOB"
+      ],
+      "aliases": [
+        "Bank of Baroda"
+      ],
+      "color": "#F58220",
+      "logoKey": "bob"
+    },
+    {
+      "key": "canara",
+      "name": "Canara Bank",
+      "domains": [
+        "canarabank.com"
+      ],
+      "dltIds": [
+        "CANBNK",
+        "CANARA"
+      ],
+      "aliases": [
+        "Canara Bank"
+      ],
+      "color": "#1B4D9B",
+      "logoKey": "canara"
+    },
+    {
+      "key": "union",
+      "name": "Union Bank of India",
+      "domains": [
+        "unionbankofindia.co.in"
+      ],
+      "dltIds": [
+        "UNIONB",
+        "UBOI"
+      ],
+      "aliases": [
+        "Union Bank of India",
+        "Union Bank"
+      ],
+      "color": "#E31E24",
+      "logoKey": "union"
+    },
+    {
+      "key": "idfcfirst",
+      "name": "IDFC FIRST Bank",
+      "domains": [
+        "idfcfirstbank.com"
+      ],
+      "dltIds": [
+        "IDFCFB",
+        "IDFCBK",
+        "IDFC"
+      ],
+      "aliases": [
+        "IDFC FIRST Bank",
+        "IDFC First",
+        "IDFC Bank"
+      ],
+      "color": "#9D1D27",
+      "logoKey": "idfcfirst"
+    },
+    {
+      "key": "indusind",
+      "name": "IndusInd Bank",
+      "domains": [
+        "indusind.com"
+      ],
+      "dltIds": [
+        "INDUSB",
+        "INDBNK",
+        "INDUS"
+      ],
+      "aliases": [
+        "IndusInd Bank"
+      ],
+      "color": "#982B2B",
+      "logoKey": "indusind"
+    },
+    {
+      "key": "yesbank",
+      "name": "Yes Bank",
+      "domains": [
+        "yesbank.in"
+      ],
+      "dltIds": [
+        "YESBNK",
+        "YESB"
+      ],
+      "aliases": [
+        "Yes Bank"
+      ],
+      "color": "#00558C",
+      "logoKey": "yesbank"
+    },
+    {
+      "key": "federal",
+      "name": "Federal Bank",
+      "domains": [
+        "federalbank.co.in"
+      ],
+      "dltIds": [
+        "FEDBNK",
+        "FEDERL"
+      ],
+      "aliases": [
+        "Federal Bank"
+      ],
+      "color": "#0D3B66",
+      "logoKey": "federal"
+    },
+    {
+      "key": "scapia",
+      "name": "Scapia",
+      "domains": [
+        "scapia.cards"
+      ],
+      "dltIds": [
+        "FEDSCP"
+      ],
+      "aliases": [
+        "Scapia"
+      ],
+      "color": "#6C4CF1",
+      "logoKey": "scapia"
+    },
+    {
+      "key": "citi",
+      "name": "Citi",
+      "domains": [
+        "citi.com"
+      ],
+      "dltIds": [
+        "CITIBK",
+        "CITI"
+      ],
+      "aliases": [
+        "Citibank",
+        "Citi"
+      ],
+      "color": "#056DAE",
+      "logoKey": "citi"
+    },
+    {
+      "key": "hsbc",
+      "name": "HSBC",
+      "domains": [
+        "hsbc.co.in"
+      ],
+      "dltIds": [
+        "HSBCIN",
+        "HSBCBK",
+        "HSBC"
+      ],
+      "aliases": [
+        "HSBC"
+      ],
+      "color": "#DB0011",
+      "logoKey": "hsbc"
+    },
+    {
+      "key": "amex",
+      "name": "American Express",
+      "domains": [
+        "americanexpress.com"
+      ],
+      "dltIds": [
+        "MYAMEX",
+        "AMEXIN",
+        "AMEX"
+      ],
+      "aliases": [
+        "American Express",
+        "Amex"
+      ],
+      "color": "#006FCF",
+      "logoKey": "amex"
+    },
+    {
+      "key": "sbicard",
+      "name": "SBI Card",
+      "domains": [
+        "sbicard.com"
+      ],
+      "dltIds": [
+        "SBICRD",
+        "MYSBIC"
+      ],
+      "aliases": [
+        "SBI Card"
+      ],
+      "color": "#0B2E6B",
+      "logoKey": "sbicard"
+    },
+    {
+      "key": "bobcard",
+      "name": "BOBCARD",
+      "domains": [
+        "bobcard.in"
+      ],
+      "dltIds": [
+        "BOBCRD"
+      ],
+      "aliases": [
+        "BOBCARD",
+        "BOB Card"
+      ],
+      "color": "#F58220",
+      "logoKey": "bobcard"
+    },
+    {
+      "key": "hdfclife",
+      "name": "HDFC Life",
+      "domains": [
+        "hdfclife.com"
+      ],
+      "dltIds": [
+        "HDFCLIFE",
+        "HDFCL"
+      ],
+      "aliases": [
+        "HDFC Life"
+      ],
+      "color": "#0066B3",
+      "logoKey": "hdfclife"
+    },
+    {
+      "key": "lic",
+      "name": "LIC",
+      "domains": [
+        "licindia.in"
+      ],
+      "dltIds": [
+        "LICINB",
+        "LICIND",
+        "LIC"
+      ],
+      "aliases": [
+        "Life Insurance Corporation",
+        "LIC"
+      ],
+      "color": "#0072BC",
+      "logoKey": "lic"
+    },
+    {
+      "key": "bajajfinserv",
+      "name": "Bajaj Finserv",
+      "domains": [
+        "bajajfinserv.in"
+      ],
+      "dltIds": [
+        "BAJAJO",
+        "BFLSMS",
+        "BAJAJF"
+      ],
+      "aliases": [
+        "Bajaj Finserv",
+        "Bajaj Finance"
+      ],
+      "color": "#005A9C",
+      "logoKey": "bajajfinserv"
+    },
+    {
+      "key": "iciciprumf",
+      "name": "ICICI Prudential MF",
+      "domains": [
+        "icicipruamc.com"
+      ],
+      "dltIds": [
+        "IPRUMF"
+      ],
+      "aliases": [
+        "ICICI Prudential Mutual Fund",
+        "ICICI Prudential",
+        "ICICI Prudential MF"
+      ],
+      "color": "#AE282E",
+      "logoKey": "iciciprumf"
+    },
+    {
+      "key": "hdfcmf",
+      "name": "HDFC Mutual Fund",
+      "domains": [
+        "hdfcfund.com"
+      ],
+      "dltIds": [
+        "HDFCMF"
+      ],
+      "aliases": [
+        "HDFC Mutual Fund",
+        "HDFC AMC",
+        "HDFC MF"
+      ],
+      "color": "#004C8F",
+      "logoKey": "hdfcmf"
+    },
+    {
+      "key": "canararobeco",
+      "name": "Canara Robeco MF",
+      "domains": [
+        "canararobeco.com"
+      ],
+      "dltIds": [
+        "CRMF",
+        "CNRBMF"
+      ],
+      "aliases": [
+        "Canara Robeco"
+      ],
+      "color": "#00AEEF",
+      "logoKey": "canararobeco"
+    },
+    {
+      "key": "poonawalla",
+      "name": "Poonawalla Fincorp",
+      "domains": [
+        "poonawallafincorp.com"
+      ],
+      "dltIds": [
+        "PFINCO"
+      ],
+      "aliases": [
+        "Poonawalla Fincorp",
+        "Poonawalla"
+      ],
+      "color": "#8B1D41",
+      "logoKey": "poonawalla"
+    },
+    {
+      "key": "adityabirlacapital",
+      "name": "Aditya Birla Capital",
+      "domains": [
+        "adityabirlacapital.com"
+      ],
+      "dltIds": [
+        "ABCSER"
+      ],
+      "aliases": [
+        "Aditya Birla Capital"
+      ],
+      "color": "#A6192E",
+      "logoKey": "adityabirlacapital"
+    },
+    {
+      "key": "bankbazaar",
+      "name": "BankBazaar",
+      "domains": [
+        "bankbazaar.com"
+      ],
+      "dltIds": [
+        "BANKBZR",
+        "BBAZCC",
+        "BNKBZR"
+      ],
+      "aliases": [
+        "BankBazaar"
+      ],
+      "color": "#F58220",
+      "logoKey": "bankbazaar"
+    },
+    {
+      "key": "wintwealth",
+      "name": "Wint Wealth",
+      "domains": [
+        "wintwealth.com"
+      ],
+      "dltIds": [
+        "WINTWL"
+      ],
+      "aliases": [
+        "Wint Wealth"
+      ],
+      "color": "#1F3A93",
+      "logoKey": "wintwealth"
+    },
+    {
+      "key": "icicilombard",
+      "name": "ICICI Lombard",
+      "domains": [
+        "icicilombard.com"
+      ],
+      "dltIds": [
+        "ICICIL",
+        "ICICIG"
+      ],
+      "aliases": [
+        "ICICI Lombard"
+      ],
+      "color": "#AE282E",
+      "logoKey": "icicilombard"
+    },
+    {
+      "key": "hdfcergo",
+      "name": "HDFC ERGO",
+      "domains": [
+        "hdfcergo.com"
+      ],
+      "dltIds": [
+        "HDFCERGO"
+      ],
+      "aliases": [
+        "HDFC ERGO"
+      ],
+      "color": "#004C8F",
+      "logoKey": "hdfcergo"
+    },
+    {
+      "key": "paytm",
+      "name": "Paytm",
+      "domains": [
+        "paytm.com"
+      ],
+      "dltIds": [
+        "PAYTMB",
+        "IPAYTM",
+        "PYTMPB",
+        "PAYTM"
+      ],
+      "aliases": [
+        "Paytm",
+        "Paytm Payments"
+      ],
+      "color": "#00BAF2",
+      "logoKey": "paytm"
+    },
+    {
+      "key": "phonepe",
+      "name": "PhonePe",
+      "domains": [
+        "phonepe.com"
+      ],
+      "dltIds": [
+        "PHONPE",
+        "PHONEPE"
+      ],
+      "aliases": [
+        "PhonePe"
+      ],
+      "color": "#5F259F",
+      "logoKey": "phonepe"
+    },
+    {
+      "key": "googlepay",
+      "name": "Google Pay",
+      "domains": [
+        "pay.google.com",
+        "googlepay.google.com"
+      ],
+      "dltIds": [
+        "GOOGLEPAY",
+        "GPAY"
+      ],
+      "aliases": [
+        "Google Pay",
+        "GPay"
+      ],
+      "color": "#1A73E8",
+      "logoKey": "googlepay"
+    },
+    {
+      "key": "amazonpay",
+      "name": "Amazon Pay",
+      "domains": [
+        "pay.amazon.in"
+      ],
+      "dltIds": [
+        "AMZNPY",
+        "APAYIN"
+      ],
+      "aliases": [
+        "Amazon Pay"
+      ],
+      "color": "#FF9900",
+      "logoKey": "amazon"
+    },
+    {
+      "key": "cred",
+      "name": "CRED",
+      "domains": [
+        "cred.club"
+      ],
+      "dltIds": [
+        "CREDCL",
+        "CREDIN",
+        "CRED"
+      ],
+      "aliases": [
+        "CRED"
+      ],
+      "color": "#111111",
+      "logoKey": "cred"
+    },
+    {
+      "key": "payzapp",
+      "name": "PayZapp",
+      "domains": [
+        "payzapp.com"
+      ],
+      "dltIds": [
+        "PAYZAP"
+      ],
+      "aliases": [
+        "PayZapp"
+      ],
+      "color": "#00A3E0",
+      "logoKey": "payzapp"
+    },
+    {
+      "key": "pluxee",
+      "name": "Pluxee",
+      "domains": [
+        "pluxee.in"
+      ],
+      "dltIds": [
+        "PLUXEE",
+        "SODEXO"
+      ],
+      "aliases": [
+        "Pluxee",
+        "Sodexo"
+      ],
+      "color": "#6C2D91",
+      "logoKey": "pluxee"
+    },
+    {
+      "key": "mobikwik",
+      "name": "MobiKwik",
+      "domains": [
+        "mobikwik.com"
+      ],
+      "dltIds": [
+        "MOBIKWIK",
+        "MOBIK"
+      ],
+      "aliases": [
+        "MobiKwik"
+      ],
+      "color": "#E31E24",
+      "logoKey": "mobikwik"
+    },
+    {
+      "key": "freecharge",
+      "name": "Freecharge",
+      "domains": [
+        "freecharge.in"
+      ],
+      "dltIds": [
+        "FREECH",
+        "FRCHRG"
+      ],
+      "aliases": [
+        "Freecharge"
+      ],
+      "color": "#E31E24",
+      "logoKey": "freecharge"
+    },
+    {
+      "key": "groww",
+      "name": "Groww",
+      "domains": [
+        "groww.in"
+      ],
+      "dltIds": [
+        "GROWW",
+        "GROW"
+      ],
+      "aliases": [
+        "Groww"
+      ],
+      "color": "#00D09C",
+      "logoKey": "groww"
+    },
+    {
+      "key": "zerodha",
+      "name": "Zerodha",
+      "domains": [
+        "zerodha.com"
+      ],
+      "dltIds": [
+        "ZERODHA",
+        "ZERODH"
+      ],
+      "aliases": [
+        "Zerodha"
+      ],
+      "color": "#387ED1",
+      "logoKey": "zerodha"
+    },
+    {
+      "key": "razorpay",
+      "name": "Razorpay",
+      "domains": [
+        "razorpay.com"
+      ],
+      "dltIds": [
+        "RAZORP",
+        "RZRPAY"
+      ],
+      "aliases": [
+        "Razorpay"
+      ],
+      "color": "#0C2451",
+      "logoKey": "razorpay"
+    },
+    {
+      "key": "bhim",
+      "name": "BHIM",
+      "domains": [
+        "bhimupiapp.in"
+      ],
+      "dltIds": [
+        "BHIM"
+      ],
+      "aliases": [
+        "BHIM"
+      ],
+      "color": "#0B5FA5",
+      "logoKey": "bhim"
+    },
+    {
+      "key": "airtel",
+      "name": "Airtel",
+      "domains": [
+        "airtel.in"
+      ],
+      "dltIds": [
+        "AIRTEL",
+        "ARTLBB",
+        "AIRBIL",
+        "AIRTL"
+      ],
+      "aliases": [
+        "Airtel",
+        "Airtel Money",
+        "Bharti Airtel"
+      ],
+      "color": "#E40000",
+      "logoKey": "airtel"
+    },
+    {
+      "key": "jio",
+      "name": "Jio",
+      "domains": [
+        "jio.com",
+        "myjio.com",
+        "t.jio"
+      ],
+      "dltIds": [
+        "JIOSVC",
+        "JIOINF",
+        "JIOGMS",
+        "JIONET",
+        "JIOPAY",
+        "JIOTUN",
+        "MYJIO",
+        "JIO"
+      ],
+      "aliases": [
+        "Reliance Jio",
+        "Jio",
+        "MyJio",
+        "JioGames",
+        "JioTunes",
+        "JioCinema",
+        "JioSaavn",
+        "JioFiber"
+      ],
+      "color": "#0F3CC9",
+      "logoKey": "jio"
+    },
+    {
+      "key": "vi",
+      "name": "Vi",
+      "domains": [
+        "myvi.in",
+        "vodafoneidea.com"
+      ],
+      "dltIds": [
+        "VICARE",
+        "VODAID",
+        "VODAFONE",
+        "VODA"
+      ],
+      "aliases": [
+        "Vodafone Idea",
+        "Vodafone"
+      ],
+      "color": "#E60000",
+      "logoKey": "vi"
+    },
+    {
+      "key": "bsnl",
+      "name": "BSNL",
+      "domains": [
+        "bsnl.co.in"
+      ],
+      "dltIds": [
+        "BSNLIN",
+        "BSNL"
+      ],
+      "aliases": [
+        "BSNL"
+      ],
+      "color": "#0052A5",
+      "logoKey": "bsnl"
+    },
+    {
+      "key": "actfibernet",
+      "name": "ACT Fibernet",
+      "domains": [
+        "actcorp.in"
+      ],
+      "dltIds": [
+        "ACTBBD",
+        "ACTCRP",
+        "ACTGRP",
+        "ACTFBN"
+      ],
+      "aliases": [
+        "ACT Fibernet",
+        "Atria Convergence"
+      ],
+      "color": "#E31E24",
+      "logoKey": "actfibernet"
+    },
+    {
+      "key": "amazon",
+      "name": "Amazon",
+      "domains": [
+        "amazon.in"
+      ],
+      "dltIds": [
+        "AMAZON",
+        "AMZNIN",
+        "AMAZONIN"
+      ],
+      "aliases": [
+        "Amazon"
+      ],
+      "color": "#FF9900",
+      "logoKey": "amazon"
+    },
+    {
+      "key": "flipkart",
+      "name": "Flipkart",
+      "domains": [
+        "flipkart.com"
+      ],
+      "dltIds": [
+        "FLPKRT",
+        "FKRTPL",
+        "FLIPKART"
+      ],
+      "aliases": [
+        "Flipkart"
+      ],
+      "color": "#2874F0",
+      "logoKey": "flipkart"
+    },
+    {
+      "key": "myntra",
+      "name": "Myntra",
+      "domains": [
+        "myntra.com"
+      ],
+      "dltIds": [
+        "MYNTRA",
+        "MYNTR"
+      ],
+      "aliases": [
+        "Myntra"
+      ],
+      "color": "#FF3F6C",
+      "logoKey": "myntra"
+    },
+    {
+      "key": "ajio",
+      "name": "AJIO",
+      "domains": [
+        "ajio.com"
+      ],
+      "dltIds": [
+        "AJIO"
+      ],
+      "aliases": [
+        "AJIO"
+      ],
+      "color": "#2B2B2B",
+      "logoKey": "ajio"
+    },
+    {
+      "key": "meesho",
+      "name": "Meesho",
+      "domains": [
+        "meesho.com"
+      ],
+      "dltIds": [
+        "MEESHO",
+        "MESHO",
+        "MEESUP"
+      ],
+      "aliases": [
+        "Meesho"
+      ],
+      "color": "#9F2089",
+      "logoKey": "meesho"
+    },
+    {
+      "key": "nykaa",
+      "name": "Nykaa",
+      "domains": [
+        "nykaa.com"
+      ],
+      "dltIds": [
+        "NYKAA"
+      ],
+      "aliases": [
+        "Nykaa"
+      ],
+      "color": "#FC2779",
+      "logoKey": "nykaa"
+    },
+    {
+      "key": "snapdeal",
+      "name": "Snapdeal",
+      "domains": [
+        "snapdeal.com"
+      ],
+      "dltIds": [
+        "SNAPDEAL",
+        "SNAPDL"
+      ],
+      "aliases": [
+        "Snapdeal"
+      ],
+      "color": "#E40000",
+      "logoKey": "snapdeal"
+    },
+    {
+      "key": "tatacliq",
+      "name": "Tata CLiQ",
+      "domains": [
+        "tatacliq.com"
+      ],
+      "dltIds": [
+        "TATACLIQ",
+        "TATACLQ"
+      ],
+      "aliases": [
+        "Tata CLiQ"
+      ],
+      "color": "#B01E2A",
+      "logoKey": "tatacliq"
+    },
+    {
+      "key": "firstcry",
+      "name": "FirstCry",
+      "domains": [
+        "firstcry.com"
+      ],
+      "dltIds": [
+        "FIRSTCRY",
+        "FRSTCR"
+      ],
+      "aliases": [
+        "FirstCry"
+      ],
+      "color": "#FF6F61",
+      "logoKey": "firstcry"
+    },
+    {
+      "key": "swiggy",
+      "name": "Swiggy",
+      "domains": [
+        "swiggy.com"
+      ],
+      "dltIds": [
+        "SWIGGY"
+      ],
+      "aliases": [
+        "Swiggy"
+      ],
+      "color": "#FC8019",
+      "logoKey": "swiggy"
+    },
+    {
+      "key": "zomato",
+      "name": "Zomato",
+      "domains": [
+        "zomato.com"
+      ],
+      "dltIds": [
+        "ZOMATO"
+      ],
+      "aliases": [
+        "Zomato"
+      ],
+      "color": "#E23744",
+      "logoKey": "zomato"
+    },
+    {
+      "key": "bigbasket",
+      "name": "bigbasket",
+      "domains": [
+        "bigbasket.com"
+      ],
+      "dltIds": [
+        "BGBSKT",
+        "BBSKET"
+      ],
+      "aliases": [
+        "bigbasket",
+        "Big Basket"
+      ],
+      "color": "#84C225",
+      "logoKey": "bigbasket"
+    },
+    {
+      "key": "dominos",
+      "name": "Domino's",
+      "domains": [
+        "dominos.co.in"
+      ],
+      "dltIds": [
+        "DOMINO",
+        "DOMINOS"
+      ],
+      "aliases": [
+        "Domino's",
+        "Dominos"
+      ],
+      "color": "#0078AE",
+      "logoKey": "dominos"
+    },
+    {
+      "key": "blinkit",
+      "name": "Blinkit",
+      "domains": [
+        "blinkit.com"
+      ],
+      "dltIds": [
+        "BLINKIT"
+      ],
+      "aliases": [
+        "Blinkit"
+      ],
+      "color": "#F8CB46",
+      "logoKey": "blinkit"
+    },
+    {
+      "key": "zepto",
+      "name": "Zepto",
+      "domains": [
+        "zepto.co.in"
+      ],
+      "dltIds": [
+        "ZEPTO"
+      ],
+      "aliases": [
+        "Zepto"
+      ],
+      "color": "#7B2FF7",
+      "logoKey": "zepto"
+    },
+    {
+      "key": "licious",
+      "name": "Licious",
+      "domains": [
+        "licious.in"
+      ],
+      "dltIds": [
+        "LICIOUS"
+      ],
+      "aliases": [
+        "Licious"
+      ],
+      "color": "#E23744",
+      "logoKey": "licious"
+    },
+    {
+      "key": "tata1mg",
+      "name": "Tata 1mg",
+      "domains": [
+        "1mg.com"
+      ],
+      "dltIds": [
+        "ONEMGX",
+        "TATMGD"
+      ],
+      "aliases": [
+        "Tata 1mg",
+        "1MG"
+      ],
+      "color": "#FF6F61",
+      "logoKey": "tata1mg"
+    },
+    {
+      "key": "apollo",
+      "name": "Apollo Pharmacy",
+      "domains": [
+        "apollopharmacy.in"
+      ],
+      "dltIds": [
+        "APOLLO",
+        "APOLO247"
+      ],
+      "aliases": [
+        "Apollo Pharmacy",
+        "Apollo 247",
+        "Apollo"
+      ],
+      "color": "#E31837",
+      "logoKey": "apollo"
+    },
+    {
+      "key": "pharmeasy",
+      "name": "PharmEasy",
+      "domains": [
+        "pharmeasy.in"
+      ],
+      "dltIds": [
+        "PHARMEASY",
+        "PHARME"
+      ],
+      "aliases": [
+        "PharmEasy"
+      ],
+      "color": "#008C95",
+      "logoKey": "pharmeasy"
+    },
+    {
+      "key": "netmeds",
+      "name": "Netmeds",
+      "domains": [
+        "netmeds.com"
+      ],
+      "dltIds": [
+        "NETMEDS"
+      ],
+      "aliases": [
+        "Netmeds"
+      ],
+      "color": "#00A2A4",
+      "logoKey": "netmeds"
+    },
+    {
+      "key": "healthkart",
+      "name": "HealthKart",
+      "domains": [
+        "healthkart.com"
+      ],
+      "dltIds": [
+        "HLTHKART",
+        "HEALTHKART"
+      ],
+      "aliases": [
+        "HealthKart"
+      ],
+      "color": "#F04E23",
+      "logoKey": "healthkart"
+    },
+    {
+      "key": "healthians",
+      "name": "Healthians",
+      "domains": [
+        "healthians.com"
+      ],
+      "dltIds": [
+        "HLTHNS"
+      ],
+      "aliases": [
+        "Healthians"
+      ],
+      "color": "#00A99D",
+      "logoKey": "healthians"
+    },
+    {
+      "key": "davaindia",
+      "name": "Davaindia",
+      "domains": [
+        "davaindia.com"
+      ],
+      "dltIds": [
+        "DAVAIN",
+        "DAVAIN1"
+      ],
+      "aliases": [
+        "Davaindia",
+        "Davaindia Generic Pharmacy"
+      ],
+      "color": "#1B7F4B",
+      "logoKey": "davaindia"
+    },
+    {
+      "key": "croma",
+      "name": "Croma",
+      "domains": [
+        "croma.com"
+      ],
+      "dltIds": [
+        "ECROMA",
+        "CROMAX"
+      ],
+      "aliases": [
+        "Croma"
+      ],
+      "color": "#00A651",
+      "logoKey": "croma"
+    },
+    {
+      "key": "vishalmegamart",
+      "name": "Vishal Mega Mart",
+      "domains": [
+        "vishalmegamart.com"
+      ],
+      "dltIds": [
+        "VISHM"
+      ],
+      "aliases": [
+        "Vishal Mega Mart"
+      ],
+      "color": "#E40000",
+      "logoKey": "vishalmegamart"
+    },
+    {
+      "key": "samsungshop",
+      "name": "Samsung Shop",
+      "domains": [
+        "samsung.com"
+      ],
+      "dltIds": [
+        "SMSNGS",
+        "SAMSNG"
+      ],
+      "aliases": [
+        "Samsung Shop",
+        "Samsung"
+      ],
+      "color": "#1428A0",
+      "logoKey": "samsungshop"
+    },
+    {
+      "key": "delhivery",
+      "name": "Delhivery",
+      "domains": [
+        "delhivery.com"
+      ],
+      "dltIds": [
+        "DLHVRY",
+        "DELHIV"
+      ],
+      "aliases": [
+        "Delhivery"
+      ],
+      "color": "#E31E24",
+      "logoKey": "delhivery"
+    },
+    {
+      "key": "bluedart",
+      "name": "Blue Dart",
+      "domains": [
+        "bluedart.com"
+      ],
+      "dltIds": [
+        "BLDART",
+        "BLUDRT"
+      ],
+      "aliases": [
+        "Blue Dart",
+        "BlueDart"
+      ],
+      "color": "#00529B",
+      "logoKey": "bluedart"
+    },
+    {
+      "key": "ekart",
+      "name": "Ekart",
+      "domains": [
+        "ekartlogistics.com"
+      ],
+      "dltIds": [
+        "EKARTL",
+        "EKTLOG"
+      ],
+      "aliases": [
+        "Ekart"
+      ],
+      "color": "#F58220",
+      "logoKey": "ekart"
+    },
+    {
+      "key": "indiapost",
+      "name": "India Post",
+      "domains": [
+        "indiapost.gov.in"
+      ],
+      "dltIds": [
+        "INPOST",
+        "DOPIND",
+        "INDPST"
+      ],
+      "aliases": [
+        "India Post"
+      ],
+      "color": "#D81E05",
+      "logoKey": "indiapost"
+    },
+    {
+      "key": "shadowfax",
+      "name": "Shadowfax",
+      "domains": [
+        "shadowfax.in"
+      ],
+      "dltIds": [
+        "SFXDEL",
+        "SFXREV",
+        "SFXDLV"
+      ],
+      "aliases": [
+        "Shadowfax"
+      ],
+      "color": "#F9C935",
+      "logoKey": "shadowfax"
+    },
+    {
+      "key": "xpressbees",
+      "name": "XpressBees",
+      "domains": [
+        "xpressbees.com"
+      ],
+      "dltIds": [
+        "XPBEES",
+        "XBEES"
+      ],
+      "aliases": [
+        "XpressBees"
+      ],
+      "color": "#E31E24",
+      "logoKey": "xpressbees"
+    },
+    {
+      "key": "dtdc",
+      "name": "DTDC",
+      "domains": [
+        "dtdc.in"
+      ],
+      "dltIds": [
+        "DTDCCR",
+        "DTDC"
+      ],
+      "aliases": [
+        "DTDC"
+      ],
+      "color": "#E31E24",
+      "logoKey": "dtdc"
+    },
+    {
+      "key": "nimbuspost",
+      "name": "NimbusPost",
+      "domains": [
+        "nimbuspost.com"
+      ],
+      "dltIds": [
+        "NMBPST",
+        "NIMBUS"
+      ],
+      "aliases": [
+        "NimbusPost"
+      ],
+      "color": "#1A73E8",
+      "logoKey": "nimbuspost"
+    },
+    {
+      "key": "irctc",
+      "name": "IRCTC",
+      "domains": [
+        "irctc.co.in"
+      ],
+      "dltIds": [
+        "IRCTCI",
+        "IRCTC"
+      ],
+      "aliases": [
+        "IRCTC"
+      ],
+      "color": "#1A4B8C",
+      "logoKey": "irctc"
+    },
+    {
+      "key": "indianrailways",
+      "name": "Indian Railways",
+      "domains": [
+        "indianrail.gov.in"
+      ],
+      "dltIds": [
+        "IRSMSA"
+      ],
+      "aliases": [
+        "Indian Railways",
+        "Indian Railway"
+      ],
+      "color": "#1A4B8C",
+      "logoKey": "indianrailways"
+    },
+    {
+      "key": "indigo",
+      "name": "IndiGo",
+      "domains": [
+        "goindigo.in"
+      ],
+      "dltIds": [
+        "INDIGO"
+      ],
+      "aliases": [
+        "IndiGo",
+        "InterGlobe Aviation"
+      ],
+      "color": "#011E62",
+      "logoKey": "indigo"
+    },
+    {
+      "key": "spicejet",
+      "name": "SpiceJet",
+      "domains": [
+        "spicejet.com"
+      ],
+      "dltIds": [
+        "SPICEJ"
+      ],
+      "aliases": [
+        "SpiceJet"
+      ],
+      "color": "#E40000",
+      "logoKey": "spicejet"
+    },
+    {
+      "key": "akasaair",
+      "name": "Akasa Air",
+      "domains": [
+        "akasaair.com"
+      ],
+      "dltIds": [
+        "AKASAA"
+      ],
+      "aliases": [
+        "Akasa Air"
+      ],
+      "color": "#FF5A1F",
+      "logoKey": "akasaair"
+    },
+    {
+      "key": "airindia",
+      "name": "Air India",
+      "domains": [
+        "airindia.com"
+      ],
+      "dltIds": [
+        "AIRIND",
+        "AIRINDIA"
+      ],
+      "aliases": [
+        "Air India"
+      ],
+      "color": "#D81E2C",
+      "logoKey": "airindia"
+    },
+    {
+      "key": "vistara",
+      "name": "Vistara",
+      "domains": [
+        "airvistara.com"
+      ],
+      "dltIds": [
+        "AIRVIS",
+        "VSTARA"
+      ],
+      "aliases": [
+        "Vistara"
+      ],
+      "color": "#7B1E3A",
+      "logoKey": "vistara"
+    },
+    {
+      "key": "makemytrip",
+      "name": "MakeMyTrip",
+      "domains": [
+        "makemytrip.com"
+      ],
+      "dltIds": [
+        "MAKEMYTRIP",
+        "MMTIN",
+        "MMT"
+      ],
+      "aliases": [
+        "MakeMyTrip",
+        "Make My Trip"
+      ],
+      "color": "#EB2226",
+      "logoKey": "makemytrip"
+    },
+    {
+      "key": "goibibo",
+      "name": "Goibibo",
+      "domains": [
+        "goibibo.com"
+      ],
+      "dltIds": [
+        "GOIBIBO"
+      ],
+      "aliases": [
+        "Goibibo"
+      ],
+      "color": "#F58220",
+      "logoKey": "goibibo"
+    },
+    {
+      "key": "cleartrip",
+      "name": "Cleartrip",
+      "domains": [
+        "cleartrip.com"
+      ],
+      "dltIds": [
+        "CLEARTRIP"
+      ],
+      "aliases": [
+        "Cleartrip"
+      ],
+      "color": "#F58220",
+      "logoKey": "cleartrip"
+    },
+    {
+      "key": "redbus",
+      "name": "redBus",
+      "domains": [
+        "redbus.in"
+      ],
+      "dltIds": [
+        "REDBUS"
+      ],
+      "aliases": [
+        "redBus"
+      ],
+      "color": "#D84E55",
+      "logoKey": "redbus"
+    },
+    {
+      "key": "uber",
+      "name": "Uber",
+      "domains": [
+        "uber.com"
+      ],
+      "dltIds": [
+        "UBERIN",
+        "UBER"
+      ],
+      "aliases": [
+        "Uber"
+      ],
+      "color": "#000000",
+      "logoKey": "uber"
+    },
+    {
+      "key": "ola",
+      "name": "Ola",
+      "domains": [
+        "olacabs.com"
+      ],
+      "dltIds": [
+        "OLACAB",
+        "OLAMNY"
+      ],
+      "aliases": [
+        "Ola Cabs"
+      ],
+      "color": "#1C1C1C",
+      "logoKey": "ola"
+    },
+    {
+      "key": "rapido",
+      "name": "Rapido",
+      "domains": [
+        "rapido.bike"
+      ],
+      "dltIds": [
+        "RAPIDO"
+      ],
+      "aliases": [
+        "Rapido"
+      ],
+      "color": "#F9C935",
+      "logoKey": "rapido"
+    },
+    {
+      "key": "ixigo",
+      "name": "ixigo",
+      "domains": [
+        "ixigo.com"
+      ],
+      "dltIds": [
+        "IXIGO"
+      ],
+      "aliases": [
+        "ixigo"
+      ],
+      "color": "#EE2E5D",
+      "logoKey": "ixigo"
+    },
+    {
+      "key": "incometax",
+      "name": "Income Tax Department",
+      "domains": [
+        "incometax.gov.in"
+      ],
+      "dltIds": [
+        "ITDEPT",
+        "ITDEFL",
+        "INCTAX"
+      ],
+      "aliases": [
+        "Income Tax Department",
+        "Income Tax"
+      ],
+      "color": "#1A4B8C",
+      "logoKey": "incometax"
+    },
+    {
+      "key": "epfo",
+      "name": "EPFO",
+      "domains": [
+        "epfindia.gov.in"
+      ],
+      "dltIds": [
+        "EPFOHO",
+        "EPFO"
+      ],
+      "aliases": [
+        "EPFO",
+        "Employees Provident Fund"
+      ],
+      "color": "#1A4B8C",
+      "logoKey": "epfo"
+    },
+    {
+      "key": "uidai",
+      "name": "UIDAI",
+      "domains": [
+        "uidai.gov.in"
+      ],
+      "dltIds": [
+        "UIDAID",
+        "AADHAR",
+        "UIDAI"
+      ],
+      "aliases": [
+        "UIDAI",
+        "Aadhaar"
+      ],
+      "color": "#1A4B8C",
+      "logoKey": "uidai"
+    },
+    {
+      "key": "digilocker",
+      "name": "DigiLocker",
+      "domains": [
+        "digilocker.gov.in"
+      ],
+      "dltIds": [
+        "DIGILKR",
+        "LOCKER",
+        "NADEGL"
+      ],
+      "aliases": [
+        "DigiLocker"
+      ],
+      "color": "#1A4B8C",
+      "logoKey": "digilocker"
+    },
+    {
+      "key": "cersai",
+      "name": "CERSAI",
+      "domains": [
+        "cersai.org.in"
+      ],
+      "dltIds": [
+        "CERSAI"
+      ],
+      "aliases": [
+        "CERSAI"
+      ],
+      "color": "#1A4B8C",
+      "logoKey": "cersai"
+    },
+    {
+      "key": "cowin",
+      "name": "CoWIN",
+      "domains": [
+        "cowin.gov.in"
+      ],
+      "dltIds": [
+        "NHPSMS",
+        "COWIN"
+      ],
+      "aliases": [
+        "CoWIN"
+      ],
+      "color": "#1A4B8C",
+      "logoKey": "cowin"
+    },
+    {
+      "key": "mygov",
+      "name": "MyGov",
+      "domains": [
+        "mygov.in"
+      ],
+      "dltIds": [
+        "MYGOVT",
+        "MYGOV"
+      ],
+      "aliases": [
+        "MyGov",
+        "MyGov Auth"
+      ],
+      "color": "#1A4B8C",
+      "logoKey": "mygov"
+    },
+    {
+      "key": "protean",
+      "name": "Protean NPS",
+      "domains": [
+        "proteantech.com"
+      ],
+      "dltIds": [
+        "PTNNPS",
+        "PTNCRA",
+        "NPSCRA",
+        "NPSIVR",
+        "PROTEA",
+        "NSDLNP",
+        "NSDLPN",
+        "CRANPS"
+      ],
+      "aliases": [
+        "Protean NPS",
+        "Protean",
+        "NSDL NPS"
+      ],
+      "color": "#1A4B8C",
+      "logoKey": "protean"
+    },
+    {
+      "key": "kfintech",
+      "name": "KFintech",
+      "domains": [
+        "kfintech.com"
+      ],
+      "dltIds": [
+        "KFNCRA"
+      ],
+      "aliases": [
+        "KFintech NPS",
+        "KFintech"
+      ],
+      "color": "#1A4B8C",
+      "logoKey": "kfintech"
+    },
+    {
+      "key": "nse",
+      "name": "NSE",
+      "domains": [
+        "nseindia.com"
+      ],
+      "dltIds": [
+        "NSESMS",
+        "NSETRA"
+      ],
+      "aliases": [
+        "National Stock Exchange",
+        "NSE"
+      ],
+      "color": "#1A4B8C",
+      "logoKey": "nse"
+    },
+    {
+      "key": "gailgas",
+      "name": "GAIL Gas",
+      "domains": [
+        "gailgas.com"
+      ],
+      "dltIds": [
+        "GAILGS"
+      ],
+      "aliases": [
+        "GAIL Gas"
+      ],
+      "color": "#0072BC",
+      "logoKey": "gailgas"
+    },
+    {
+      "key": "narayanahealth",
+      "name": "Narayana Health",
+      "domains": [
+        "narayanahealth.org"
+      ],
+      "dltIds": [
+        "NCARE"
+      ],
+      "aliases": [
+        "Narayana Health"
+      ],
+      "color": "#0055A5",
+      "logoKey": "narayanahealth"
+    },
+    {
+      "key": "google",
+      "name": "Google",
+      "domains": [
+        "google.com"
+      ],
+      "dltIds": [
+        "GOOGLE",
+        "GOOGL"
+      ],
+      "aliases": [
+        "Google"
+      ],
+      "color": "#4285F4",
+      "logoKey": "google"
+    },
+    {
+      "key": "netflix",
+      "name": "Netflix",
+      "domains": [
+        "netflix.com"
+      ],
+      "dltIds": [
+        "NETFLIX",
+        "NETFLX"
+      ],
+      "aliases": [
+        "Netflix"
+      ],
+      "color": "#E50914",
+      "logoKey": "netflix"
+    },
+    {
+      "key": "sonyliv",
+      "name": "Sony LIV",
+      "domains": [
+        "sonyliv.com"
+      ],
+      "dltIds": [
+        "LIVCNF",
+        "SONYLV"
+      ],
+      "aliases": [
+        "Sony LIV",
+        "SonyLIV"
+      ],
+      "color": "#000000",
+      "logoKey": "sonyliv"
+    },
+    {
+      "key": "hotstar",
+      "name": "JioHotstar",
+      "domains": [
+        "hotstar.com",
+        "jiohotstar.com"
+      ],
+      "dltIds": [
+        "JIOHOTSTAR",
+        "JIOHOT",
+        "HOTSTAR",
+        "DISNEY"
+      ],
+      "aliases": [
+        "JioHotstar",
+        "Disney+ Hotstar",
+        "Hotstar",
+        "Disney Plus Hotstar"
+      ],
+      "color": "#0F1014",
+      "logoKey": "hotstar"
+    },
+    {
+      "key": "spotify",
+      "name": "Spotify",
+      "domains": [
+        "spotify.com"
+      ],
+      "dltIds": [
+        "SPOTIFY"
+      ],
+      "aliases": [
+        "Spotify"
+      ],
+      "color": "#1DB954",
+      "logoKey": "spotify"
+    },
+    {
+      "key": "youtube",
+      "name": "YouTube",
+      "domains": [
+        "youtube.com"
+      ],
+      "dltIds": [
+        "YOUTUBE"
+      ],
+      "aliases": [
+        "YouTube"
+      ],
+      "color": "#FF0000",
+      "logoKey": "youtube"
+    },
+    {
+      "key": "whatsapp",
+      "name": "WhatsApp",
+      "domains": [
+        "whatsapp.com"
+      ],
+      "dltIds": [
+        "WHATSAPP"
+      ],
+      "aliases": [
+        "WhatsApp"
+      ],
+      "color": "#25D366",
+      "logoKey": "whatsapp"
+    },
+    {
+      "key": "instagram",
+      "name": "Instagram",
+      "domains": [
+        "instagram.com"
+      ],
+      "dltIds": [
+        "INSTAGRAM"
+      ],
+      "aliases": [
+        "Instagram"
+      ],
+      "color": "#E4405F",
+      "logoKey": "instagram"
+    },
+    {
+      "key": "linkedin",
+      "name": "LinkedIn",
+      "domains": [
+        "linkedin.com"
+      ],
+      "dltIds": [
+        "LINKEDIN"
+      ],
+      "aliases": [
+        "LinkedIn"
+      ],
+      "color": "#0A66C2",
+      "logoKey": "linkedin"
+    },
+    {
+      "key": "telegram",
+      "name": "Telegram",
+      "domains": [
+        "telegram.org"
+      ],
+      "dltIds": [
+        "TELEGRAM"
+      ],
+      "aliases": [
+        "Telegram"
+      ],
+      "color": "#26A5E4",
+      "logoKey": "telegram"
+    },
+    {
+      "key": "truecaller",
+      "name": "Truecaller",
+      "domains": [
+        "truecaller.com"
+      ],
+      "dltIds": [
+        "TRUECALLER"
+      ],
+      "aliases": [
+        "Truecaller"
+      ],
+      "color": "#0087FF",
+      "logoKey": "truecaller"
+    },
+    {
+      "key": "justdial",
+      "name": "Justdial",
+      "domains": [
+        "justdial.com"
+      ],
+      "dltIds": [
+        "JUSTDL"
+      ],
+      "aliases": [
+        "Justdial"
+      ],
+      "color": "#1A73E8",
+      "logoKey": "justdial"
+    },
+    {
+      "key": "nobrokerhood",
+      "name": "NoBrokerHood",
+      "domains": [
+        "nobrokerhood.com"
+      ],
+      "dltIds": [
+        "NBHOOD",
+        "NOBRKR"
+      ],
+      "aliases": [
+        "NoBrokerHood"
+      ],
+      "color": "#1A73E8",
+      "logoKey": "nobrokerhood"
+    }
+  ]
+}
