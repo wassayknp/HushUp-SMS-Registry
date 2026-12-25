@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "updated": "2026-12-24",
+  "version": 2,
+  "updated": "2026-12-25",
   "source": "https://github.com/wassayknp/HushUp-SMS-Registry",
   "logoBaseUrl": "https://raw.githubusercontent.com/wassayknp/HushUp-SMS-Registry/main/logos/",
   "brands": [
@@ -22,7 +22,8 @@
         "HDFC"
       ],
       "color": "#004C8F",
-      "logoKey": "hdfc"
+      "logoKey": "hdfc",
+      "category": "bank"
     },
     {
       "key": "icici",
@@ -41,7 +42,8 @@
         "ICICI"
       ],
       "color": "#F06321",
-      "logoKey": "icici"
+      "logoKey": "icici",
+      "category": "bank"
     },
     {
       "key": "sbi",
@@ -71,7 +73,8 @@
         "SBI Bank"
       ],
       "color": "#280071",
-      "logoKey": "sbi"
+      "logoKey": "sbi",
+      "category": "bank"
     },
     {
       "key": "axis",
@@ -88,7 +91,8 @@
         "Axis Bank"
       ],
       "color": "#97144D",
-      "logoKey": "axis"
+      "logoKey": "axis",
+      "category": "bank"
     },
     {
       "key": "kotak",
@@ -106,7 +110,8 @@
         "Kotak"
       ],
       "color": "#ED1C24",
-      "logoKey": "kotak"
+      "logoKey": "kotak",
+      "category": "bank"
     },
     {
       "key": "pnb",
@@ -124,7 +129,8 @@
         "PNB"
       ],
       "color": "#B51A1A",
-      "logoKey": "pnb"
+      "logoKey": "pnb",
+      "category": "bank"
     },
     {
       "key": "bob",
@@ -141,7 +147,8 @@
         "Bank of Baroda"
       ],
       "color": "#F58220",
-      "logoKey": "bob"
+      "logoKey": "bob",
+      "category": "bank"
     },
     {
       "key": "canara",
@@ -157,7 +164,8 @@
         "Canara Bank"
       ],
       "color": "#1B4D9B",
-      "logoKey": "canara"
+      "logoKey": "canara",
+      "category": "bank"
     },
     {
       "key": "union",
@@ -174,7 +182,8 @@
         "Union Bank"
       ],
       "color": "#E31E24",
-      "logoKey": "union"
+      "logoKey": "union",
+      "category": "bank"
     },
     {
       "key": "idfcfirst",
@@ -193,7 +202,8 @@
         "IDFC Bank"
       ],
       "color": "#9D1D27",
-      "logoKey": "idfcfirst"
+      "logoKey": "idfcfirst",
+      "category": "bank"
     },
     {
       "key": "indusind",
@@ -210,7 +220,8 @@
         "IndusInd Bank"
       ],
       "color": "#982B2B",
-      "logoKey": "indusind"
+      "logoKey": "indusind",
+      "category": "bank"
     },
     {
       "key": "yesbank",
@@ -226,7 +237,8 @@
         "Yes Bank"
       ],
       "color": "#00558C",
-      "logoKey": "yesbank"
+      "logoKey": "yesbank",
+      "category": "bank"
     },
     {
       "key": "federal",
@@ -242,7 +254,8 @@
         "Federal Bank"
       ],
       "color": "#0D3B66",
-      "logoKey": "federal"
+      "logoKey": "federal",
+      "category": "bank"
     },
     {
       "key": "scapia",
@@ -257,7 +270,8 @@
         "Scapia"
       ],
       "color": "#6C4CF1",
-      "logoKey": "scapia"
+      "logoKey": "scapia",
+      "category": "finance"
     },
     {
       "key": "citi",
@@ -274,7 +288,8 @@
         "Citi"
       ],
       "color": "#056DAE",
-      "logoKey": "citi"
+      "logoKey": "citi",
+      "category": "bank"
     },
     {
       "key": "hsbc",
@@ -291,7 +306,8 @@
         "HSBC"
       ],
       "color": "#DB0011",
-      "logoKey": "hsbc"
+      "logoKey": "hsbc",
+      "category": "bank"
     },
     {
       "key": "amex",
@@ -309,7 +325,8 @@
         "Amex"
       ],
       "color": "#006FCF",
-      "logoKey": "amex"
+      "logoKey": "amex",
+      "category": "finance"
     },
     {
       "key": "sbicard",
@@ -325,7 +342,8 @@
         "SBI Card"
       ],
       "color": "#0B2E6B",
-      "logoKey": "sbicard"
+      "logoKey": "sbicard",
+      "category": "finance"
     },
     {
       "key": "bobcard",
@@ -341,7 +359,8 @@
         "BOB Card"
       ],
       "color": "#F58220",
-      "logoKey": "bobcard"
+      "logoKey": "bobcard",
+      "category": "finance"
     },
     {
       "key": "hdfclife",
@@ -357,7 +376,8 @@
         "HDFC Life"
       ],
       "color": "#0066B3",
-      "logoKey": "hdfclife"
+      "logoKey": "hdfclife",
+      "category": "finance"
     },
     {
       "key": "lic",
@@ -375,7 +395,8 @@
         "LIC"
       ],
       "color": "#0072BC",
-      "logoKey": "lic"
+      "logoKey": "lic",
+      "category": "finance"
     },
     {
       "key": "bajajfinserv",
@@ -393,7 +414,8 @@
         "Bajaj Finance"
       ],
       "color": "#005A9C",
-      "logoKey": "bajajfinserv"
+      "logoKey": "bajajfinserv",
+      "category": "finance"
     },
     {
       "key": "iciciprumf",
@@ -410,7 +432,8 @@
         "ICICI Prudential MF"
       ],
       "color": "#AE282E",
-      "logoKey": "iciciprumf"
+      "logoKey": "iciciprumf",
+      "category": "finance"
     },
     {
       "key": "hdfcmf",
@@ -427,7 +450,8 @@
         "HDFC MF"
       ],
       "color": "#004C8F",
-      "logoKey": "hdfcmf"
+      "logoKey": "hdfcmf",
+      "category": "finance"
     },
     {
       "key": "canararobeco",
@@ -443,7 +467,8 @@
         "Canara Robeco"
       ],
       "color": "#00AEEF",
-      "logoKey": "canararobeco"
+      "logoKey": "canararobeco",
+      "category": "finance"
     },
     {
       "key": "poonawalla",
@@ -459,7 +484,8 @@
         "Poonawalla"
       ],
       "color": "#8B1D41",
-      "logoKey": "poonawalla"
+      "logoKey": "poonawalla",
+      "category": "finance"
     },
     {
       "key": "adityabirlacapital",
@@ -474,7 +500,8 @@
         "Aditya Birla Capital"
       ],
       "color": "#A6192E",
-      "logoKey": "adityabirlacapital"
+      "logoKey": "adityabirlacapital",
+      "category": "finance"
     },
     {
       "key": "bankbazaar",
@@ -491,7 +518,8 @@
         "BankBazaar"
       ],
       "color": "#F58220",
-      "logoKey": "bankbazaar"
+      "logoKey": "bankbazaar",
+      "category": "finance"
     },
     {
       "key": "wintwealth",
@@ -506,7 +534,8 @@
         "Wint Wealth"
       ],
       "color": "#1F3A93",
-      "logoKey": "wintwealth"
+      "logoKey": "wintwealth",
+      "category": "finance"
     },
     {
       "key": "icicilombard",
@@ -522,7 +551,8 @@
         "ICICI Lombard"
       ],
       "color": "#AE282E",
-      "logoKey": "icicilombard"
+      "logoKey": "icicilombard",
+      "category": "finance"
     },
     {
       "key": "hdfcergo",
@@ -537,7 +567,8 @@
         "HDFC ERGO"
       ],
       "color": "#004C8F",
-      "logoKey": "hdfcergo"
+      "logoKey": "hdfcergo",
+      "category": "finance"
     },
     {
       "key": "paytm",
@@ -556,7 +587,8 @@
         "Paytm Payments"
       ],
       "color": "#00BAF2",
-      "logoKey": "paytm"
+      "logoKey": "paytm",
+      "category": "payments"
     },
     {
       "key": "phonepe",
@@ -572,7 +604,8 @@
         "PhonePe"
       ],
       "color": "#5F259F",
-      "logoKey": "phonepe"
+      "logoKey": "phonepe",
+      "category": "payments"
     },
     {
       "key": "googlepay",
@@ -590,7 +623,8 @@
         "GPay"
       ],
       "color": "#1A73E8",
-      "logoKey": "googlepay"
+      "logoKey": "googlepay",
+      "category": "payments"
     },
     {
       "key": "amazonpay",
@@ -606,7 +640,8 @@
         "Amazon Pay"
       ],
       "color": "#FF9900",
-      "logoKey": "amazon"
+      "logoKey": "amazon",
+      "category": "payments"
     },
     {
       "key": "cred",
@@ -623,7 +658,8 @@
         "CRED"
       ],
       "color": "#111111",
-      "logoKey": "cred"
+      "logoKey": "cred",
+      "category": "payments"
     },
     {
       "key": "payzapp",
@@ -638,7 +674,8 @@
         "PayZapp"
       ],
       "color": "#00A3E0",
-      "logoKey": "payzapp"
+      "logoKey": "payzapp",
+      "category": "payments"
     },
     {
       "key": "pluxee",
@@ -655,7 +692,8 @@
         "Sodexo"
       ],
       "color": "#6C2D91",
-      "logoKey": "pluxee"
+      "logoKey": "pluxee",
+      "category": "payments"
     },
     {
       "key": "mobikwik",
@@ -671,7 +709,8 @@
         "MobiKwik"
       ],
       "color": "#E31E24",
-      "logoKey": "mobikwik"
+      "logoKey": "mobikwik",
+      "category": "payments"
     },
     {
       "key": "freecharge",
@@ -687,7 +726,8 @@
         "Freecharge"
       ],
       "color": "#E31E24",
-      "logoKey": "freecharge"
+      "logoKey": "freecharge",
+      "category": "payments"
     },
     {
       "key": "groww",
@@ -703,7 +743,8 @@
         "Groww"
       ],
       "color": "#00D09C",
-      "logoKey": "groww"
+      "logoKey": "groww",
+      "category": "finance"
     },
     {
       "key": "zerodha",
@@ -719,7 +760,8 @@
         "Zerodha"
       ],
       "color": "#387ED1",
-      "logoKey": "zerodha"
+      "logoKey": "zerodha",
+      "category": "finance"
     },
     {
       "key": "razorpay",
@@ -735,7 +777,8 @@
         "Razorpay"
       ],
       "color": "#0C2451",
-      "logoKey": "razorpay"
+      "logoKey": "razorpay",
+      "category": "finance"
     },
     {
       "key": "bhim",
@@ -750,7 +793,8 @@
         "BHIM"
       ],
       "color": "#0B5FA5",
-      "logoKey": "bhim"
+      "logoKey": "bhim",
+      "category": "payments"
     },
     {
       "key": "airtel",
@@ -770,7 +814,8 @@
         "Bharti Airtel"
       ],
       "color": "#E40000",
-      "logoKey": "airtel"
+      "logoKey": "airtel",
+      "category": "telecom"
     },
     {
       "key": "jio",
@@ -801,7 +846,8 @@
         "JioFiber"
       ],
       "color": "#0F3CC9",
-      "logoKey": "jio"
+      "logoKey": "jio",
+      "category": "telecom"
     },
     {
       "key": "vi",
@@ -821,7 +867,8 @@
         "Vodafone"
       ],
       "color": "#E60000",
-      "logoKey": "vi"
+      "logoKey": "vi",
+      "category": "telecom"
     },
     {
       "key": "bsnl",
@@ -837,7 +884,8 @@
         "BSNL"
       ],
       "color": "#0052A5",
-      "logoKey": "bsnl"
+      "logoKey": "bsnl",
+      "category": "telecom"
     },
     {
       "key": "actfibernet",
@@ -856,7 +904,8 @@
         "Atria Convergence"
       ],
       "color": "#E31E24",
-      "logoKey": "actfibernet"
+      "logoKey": "actfibernet",
+      "category": "telecom"
     },
     {
       "key": "amazon",
@@ -873,7 +922,8 @@
         "Amazon"
       ],
       "color": "#FF9900",
-      "logoKey": "amazon"
+      "logoKey": "amazon",
+      "category": "shopping"
     },
     {
       "key": "flipkart",
@@ -890,7 +940,8 @@
         "Flipkart"
       ],
       "color": "#2874F0",
-      "logoKey": "flipkart"
+      "logoKey": "flipkart",
+      "category": "shopping"
     },
     {
       "key": "myntra",
@@ -906,7 +957,8 @@
         "Myntra"
       ],
       "color": "#FF3F6C",
-      "logoKey": "myntra"
+      "logoKey": "myntra",
+      "category": "shopping"
     },
     {
       "key": "ajio",
@@ -921,7 +973,8 @@
         "AJIO"
       ],
       "color": "#2B2B2B",
-      "logoKey": "ajio"
+      "logoKey": "ajio",
+      "category": "shopping"
     },
     {
       "key": "meesho",
@@ -938,7 +991,8 @@
         "Meesho"
       ],
       "color": "#9F2089",
-      "logoKey": "meesho"
+      "logoKey": "meesho",
+      "category": "shopping"
     },
     {
       "key": "nykaa",
@@ -953,7 +1007,8 @@
         "Nykaa"
       ],
       "color": "#FC2779",
-      "logoKey": "nykaa"
+      "logoKey": "nykaa",
+      "category": "shopping"
     },
     {
       "key": "snapdeal",
@@ -969,7 +1024,8 @@
         "Snapdeal"
       ],
       "color": "#E40000",
-      "logoKey": "snapdeal"
+      "logoKey": "snapdeal",
+      "category": "shopping"
     },
     {
       "key": "tatacliq",
@@ -985,7 +1041,8 @@
         "Tata CLiQ"
       ],
       "color": "#B01E2A",
-      "logoKey": "tatacliq"
+      "logoKey": "tatacliq",
+      "category": "shopping"
     },
     {
       "key": "firstcry",
@@ -1001,7 +1058,8 @@
         "FirstCry"
       ],
       "color": "#FF6F61",
-      "logoKey": "firstcry"
+      "logoKey": "firstcry",
+      "category": "shopping"
     },
     {
       "key": "swiggy",
@@ -1016,7 +1074,8 @@
         "Swiggy"
       ],
       "color": "#FC8019",
-      "logoKey": "swiggy"
+      "logoKey": "swiggy",
+      "category": "food"
     },
     {
       "key": "zomato",
@@ -1031,7 +1090,8 @@
         "Zomato"
       ],
       "color": "#E23744",
-      "logoKey": "zomato"
+      "logoKey": "zomato",
+      "category": "food"
     },
     {
       "key": "bigbasket",
@@ -1048,7 +1108,8 @@
         "Big Basket"
       ],
       "color": "#84C225",
-      "logoKey": "bigbasket"
+      "logoKey": "bigbasket",
+      "category": "food"
     },
     {
       "key": "dominos",
@@ -1065,7 +1126,8 @@
         "Dominos"
       ],
       "color": "#0078AE",
-      "logoKey": "dominos"
+      "logoKey": "dominos",
+      "category": "food"
     },
     {
       "key": "blinkit",
@@ -1080,7 +1142,8 @@
         "Blinkit"
       ],
       "color": "#F8CB46",
-      "logoKey": "blinkit"
+      "logoKey": "blinkit",
+      "category": "food"
     },
     {
       "key": "zepto",
@@ -1095,7 +1158,8 @@
         "Zepto"
       ],
       "color": "#7B2FF7",
-      "logoKey": "zepto"
+      "logoKey": "zepto",
+      "category": "food"
     },
     {
       "key": "licious",
@@ -1110,7 +1174,8 @@
         "Licious"
       ],
       "color": "#E23744",
-      "logoKey": "licious"
+      "logoKey": "licious",
+      "category": "food"
     },
     {
       "key": "tata1mg",
@@ -1127,7 +1192,8 @@
         "1MG"
       ],
       "color": "#FF6F61",
-      "logoKey": "tata1mg"
+      "logoKey": "tata1mg",
+      "category": "health"
     },
     {
       "key": "apollo",
@@ -1145,7 +1211,8 @@
         "Apollo"
       ],
       "color": "#E31837",
-      "logoKey": "apollo"
+      "logoKey": "apollo",
+      "category": "health"
     },
     {
       "key": "pharmeasy",
@@ -1161,7 +1228,8 @@
         "PharmEasy"
       ],
       "color": "#008C95",
-      "logoKey": "pharmeasy"
+      "logoKey": "pharmeasy",
+      "category": "health"
     },
     {
       "key": "netmeds",
@@ -1176,7 +1244,8 @@
         "Netmeds"
       ],
       "color": "#00A2A4",
-      "logoKey": "netmeds"
+      "logoKey": "netmeds",
+      "category": "health"
     },
     {
       "key": "healthkart",
@@ -1192,7 +1261,8 @@
         "HealthKart"
       ],
       "color": "#F04E23",
-      "logoKey": "healthkart"
+      "logoKey": "healthkart",
+      "category": "health"
     },
     {
       "key": "healthians",
@@ -1207,7 +1277,8 @@
         "Healthians"
       ],
       "color": "#00A99D",
-      "logoKey": "healthians"
+      "logoKey": "healthians",
+      "category": "health"
     },
     {
       "key": "davaindia",
@@ -1224,7 +1295,8 @@
         "Davaindia Generic Pharmacy"
       ],
       "color": "#1B7F4B",
-      "logoKey": "davaindia"
+      "logoKey": "davaindia",
+      "category": "health"
     },
     {
       "key": "croma",
@@ -1240,7 +1312,8 @@
         "Croma"
       ],
       "color": "#00A651",
-      "logoKey": "croma"
+      "logoKey": "croma",
+      "category": "shopping"
     },
     {
       "key": "vishalmegamart",
@@ -1255,7 +1328,8 @@
         "Vishal Mega Mart"
       ],
       "color": "#E40000",
-      "logoKey": "vishalmegamart"
+      "logoKey": "vishalmegamart",
+      "category": "shopping"
     },
     {
       "key": "samsungshop",
@@ -1272,7 +1346,8 @@
         "Samsung"
       ],
       "color": "#1428A0",
-      "logoKey": "samsungshop"
+      "logoKey": "samsungshop",
+      "category": "shopping"
     },
     {
       "key": "delhivery",
@@ -1288,7 +1363,8 @@
         "Delhivery"
       ],
       "color": "#E31E24",
-      "logoKey": "delhivery"
+      "logoKey": "delhivery",
+      "category": "delivery"
     },
     {
       "key": "bluedart",
@@ -1305,7 +1381,8 @@
         "BlueDart"
       ],
       "color": "#00529B",
-      "logoKey": "bluedart"
+      "logoKey": "bluedart",
+      "category": "delivery"
     },
     {
       "key": "ekart",
@@ -1321,7 +1398,8 @@
         "Ekart"
       ],
       "color": "#F58220",
-      "logoKey": "ekart"
+      "logoKey": "ekart",
+      "category": "delivery"
     },
     {
       "key": "indiapost",
@@ -1338,7 +1416,8 @@
         "India Post"
       ],
       "color": "#D81E05",
-      "logoKey": "indiapost"
+      "logoKey": "indiapost",
+      "category": "delivery"
     },
     {
       "key": "shadowfax",
@@ -1355,7 +1434,8 @@
         "Shadowfax"
       ],
       "color": "#F9C935",
-      "logoKey": "shadowfax"
+      "logoKey": "shadowfax",
+      "category": "delivery"
     },
     {
       "key": "xpressbees",
@@ -1371,7 +1451,8 @@
         "XpressBees"
       ],
       "color": "#E31E24",
-      "logoKey": "xpressbees"
+      "logoKey": "xpressbees",
+      "category": "delivery"
     },
     {
       "key": "dtdc",
@@ -1387,7 +1468,8 @@
         "DTDC"
       ],
       "color": "#E31E24",
-      "logoKey": "dtdc"
+      "logoKey": "dtdc",
+      "category": "delivery"
     },
     {
       "key": "nimbuspost",
@@ -1403,7 +1485,8 @@
         "NimbusPost"
       ],
       "color": "#1A73E8",
-      "logoKey": "nimbuspost"
+      "logoKey": "nimbuspost",
+      "category": "delivery"
     },
     {
       "key": "irctc",
@@ -1419,7 +1502,8 @@
         "IRCTC"
       ],
       "color": "#1A4B8C",
-      "logoKey": "irctc"
+      "logoKey": "irctc",
+      "category": "travel"
     },
     {
       "key": "indianrailways",
@@ -1435,7 +1519,8 @@
         "Indian Railway"
       ],
       "color": "#1A4B8C",
-      "logoKey": "indianrailways"
+      "logoKey": "indianrailways",
+      "category": "travel"
     },
     {
       "key": "indigo",
@@ -1451,7 +1536,8 @@
         "InterGlobe Aviation"
       ],
       "color": "#011E62",
-      "logoKey": "indigo"
+      "logoKey": "indigo",
+      "category": "travel"
     },
     {
       "key": "spicejet",
@@ -1466,7 +1552,8 @@
         "SpiceJet"
       ],
       "color": "#E40000",
-      "logoKey": "spicejet"
+      "logoKey": "spicejet",
+      "category": "travel"
     },
     {
       "key": "akasaair",
@@ -1481,7 +1568,8 @@
         "Akasa Air"
       ],
       "color": "#FF5A1F",
-      "logoKey": "akasaair"
+      "logoKey": "akasaair",
+      "category": "travel"
     },
     {
       "key": "airindia",
@@ -1497,7 +1585,8 @@
         "Air India"
       ],
       "color": "#D81E2C",
-      "logoKey": "airindia"
+      "logoKey": "airindia",
+      "category": "travel"
     },
     {
       "key": "vistara",
@@ -1513,7 +1602,8 @@
         "Vistara"
       ],
       "color": "#7B1E3A",
-      "logoKey": "vistara"
+      "logoKey": "vistara",
+      "category": "travel"
     },
     {
       "key": "makemytrip",
@@ -1531,7 +1621,8 @@
         "Make My Trip"
       ],
       "color": "#EB2226",
-      "logoKey": "makemytrip"
+      "logoKey": "makemytrip",
+      "category": "travel"
     },
     {
       "key": "goibibo",
@@ -1546,7 +1637,8 @@
         "Goibibo"
       ],
       "color": "#F58220",
-      "logoKey": "goibibo"
+      "logoKey": "goibibo",
+      "category": "travel"
     },
     {
       "key": "cleartrip",
@@ -1561,7 +1653,8 @@
         "Cleartrip"
       ],
       "color": "#F58220",
-      "logoKey": "cleartrip"
+      "logoKey": "cleartrip",
+      "category": "travel"
     },
     {
       "key": "redbus",
@@ -1576,7 +1669,8 @@
         "redBus"
       ],
       "color": "#D84E55",
-      "logoKey": "redbus"
+      "logoKey": "redbus",
+      "category": "travel"
     },
     {
       "key": "uber",
@@ -1592,7 +1686,8 @@
         "Uber"
       ],
       "color": "#000000",
-      "logoKey": "uber"
+      "logoKey": "uber",
+      "category": "travel"
     },
     {
       "key": "ola",
@@ -1608,7 +1703,8 @@
         "Ola Cabs"
       ],
       "color": "#1C1C1C",
-      "logoKey": "ola"
+      "logoKey": "ola",
+      "category": "travel"
     },
     {
       "key": "rapido",
@@ -1623,7 +1719,8 @@
         "Rapido"
       ],
       "color": "#F9C935",
-      "logoKey": "rapido"
+      "logoKey": "rapido",
+      "category": "travel"
     },
     {
       "key": "ixigo",
@@ -1638,7 +1735,8 @@
         "ixigo"
       ],
       "color": "#EE2E5D",
-      "logoKey": "ixigo"
+      "logoKey": "ixigo",
+      "category": "travel"
     },
     {
       "key": "incometax",
@@ -1656,7 +1754,8 @@
         "Income Tax"
       ],
       "color": "#1A4B8C",
-      "logoKey": "incometax"
+      "logoKey": "incometax",
+      "category": "government"
     },
     {
       "key": "epfo",
@@ -1673,7 +1772,8 @@
         "Employees Provident Fund"
       ],
       "color": "#1A4B8C",
-      "logoKey": "epfo"
+      "logoKey": "epfo",
+      "category": "government"
     },
     {
       "key": "uidai",
@@ -1691,7 +1791,8 @@
         "Aadhaar"
       ],
       "color": "#1A4B8C",
-      "logoKey": "uidai"
+      "logoKey": "uidai",
+      "category": "government"
     },
     {
       "key": "digilocker",
@@ -1708,7 +1809,8 @@
         "DigiLocker"
       ],
       "color": "#1A4B8C",
-      "logoKey": "digilocker"
+      "logoKey": "digilocker",
+      "category": "government"
     },
     {
       "key": "cersai",
@@ -1723,7 +1825,8 @@
         "CERSAI"
       ],
       "color": "#1A4B8C",
-      "logoKey": "cersai"
+      "logoKey": "cersai",
+      "category": "government"
     },
     {
       "key": "cowin",
@@ -1739,7 +1842,8 @@
         "CoWIN"
       ],
       "color": "#1A4B8C",
-      "logoKey": "cowin"
+      "logoKey": "cowin",
+      "category": "government"
     },
     {
       "key": "mygov",
@@ -1756,7 +1860,8 @@
         "MyGov Auth"
       ],
       "color": "#1A4B8C",
-      "logoKey": "mygov"
+      "logoKey": "mygov",
+      "category": "government"
     },
     {
       "key": "protean",
@@ -1780,7 +1885,8 @@
         "NSDL NPS"
       ],
       "color": "#1A4B8C",
-      "logoKey": "protean"
+      "logoKey": "protean",
+      "category": "finance"
     },
     {
       "key": "kfintech",
@@ -1796,7 +1902,8 @@
         "KFintech"
       ],
       "color": "#1A4B8C",
-      "logoKey": "kfintech"
+      "logoKey": "kfintech",
+      "category": "finance"
     },
     {
       "key": "nse",
@@ -1813,7 +1920,8 @@
         "NSE"
       ],
       "color": "#1A4B8C",
-      "logoKey": "nse"
+      "logoKey": "nse",
+      "category": "finance"
     },
     {
       "key": "gailgas",
@@ -1828,7 +1936,8 @@
         "GAIL Gas"
       ],
       "color": "#0072BC",
-      "logoKey": "gailgas"
+      "logoKey": "gailgas",
+      "category": "utility"
     },
     {
       "key": "narayanahealth",
@@ -1843,7 +1952,8 @@
         "Narayana Health"
       ],
       "color": "#0055A5",
-      "logoKey": "narayanahealth"
+      "logoKey": "narayanahealth",
+      "category": "health"
     },
     {
       "key": "google",
@@ -1859,7 +1969,8 @@
         "Google"
       ],
       "color": "#4285F4",
-      "logoKey": "google"
+      "logoKey": "google",
+      "category": "entertainment"
     },
     {
       "key": "netflix",
@@ -1875,7 +1986,8 @@
         "Netflix"
       ],
       "color": "#E50914",
-      "logoKey": "netflix"
+      "logoKey": "netflix",
+      "category": "entertainment"
     },
     {
       "key": "sonyliv",
@@ -1892,7 +2004,8 @@
         "SonyLIV"
       ],
       "color": "#000000",
-      "logoKey": "sonyliv"
+      "logoKey": "sonyliv",
+      "category": "entertainment"
     },
     {
       "key": "hotstar",
@@ -1914,7 +2027,8 @@
         "Disney Plus Hotstar"
       ],
       "color": "#0F1014",
-      "logoKey": "hotstar"
+      "logoKey": "hotstar",
+      "category": "entertainment"
     },
     {
       "key": "spotify",
@@ -1929,7 +2043,8 @@
         "Spotify"
       ],
       "color": "#1DB954",
-      "logoKey": "spotify"
+      "logoKey": "spotify",
+      "category": "entertainment"
     },
     {
       "key": "youtube",
@@ -1944,7 +2059,8 @@
         "YouTube"
       ],
       "color": "#FF0000",
-      "logoKey": "youtube"
+      "logoKey": "youtube",
+      "category": "entertainment"
     },
     {
       "key": "whatsapp",
@@ -1959,7 +2075,8 @@
         "WhatsApp"
       ],
       "color": "#25D366",
-      "logoKey": "whatsapp"
+      "logoKey": "whatsapp",
+      "category": "social"
     },
     {
       "key": "instagram",
@@ -1974,7 +2091,8 @@
         "Instagram"
       ],
       "color": "#E4405F",
-      "logoKey": "instagram"
+      "logoKey": "instagram",
+      "category": "social"
     },
     {
       "key": "linkedin",
@@ -1989,7 +2107,8 @@
         "LinkedIn"
       ],
       "color": "#0A66C2",
-      "logoKey": "linkedin"
+      "logoKey": "linkedin",
+      "category": "social"
     },
     {
       "key": "telegram",
@@ -2004,7 +2123,8 @@
         "Telegram"
       ],
       "color": "#26A5E4",
-      "logoKey": "telegram"
+      "logoKey": "telegram",
+      "category": "social"
     },
     {
       "key": "truecaller",
@@ -2019,7 +2139,8 @@
         "Truecaller"
       ],
       "color": "#0087FF",
-      "logoKey": "truecaller"
+      "logoKey": "truecaller",
+      "category": "social"
     },
     {
       "key": "justdial",
@@ -2034,7 +2155,8 @@
         "Justdial"
       ],
       "color": "#1A73E8",
-      "logoKey": "justdial"
+      "logoKey": "justdial",
+      "category": "social"
     },
     {
       "key": "nobrokerhood",
@@ -2050,7 +2172,9 @@
         "NoBrokerHood"
       ],
       "color": "#1A73E8",
-      "logoKey": "nobrokerhood"
+      "logoKey": "nobrokerhood",
+      "category": "social"
     }
-  ]
+  ],
+  "logoVersion": 2
 }
